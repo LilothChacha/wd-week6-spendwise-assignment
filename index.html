@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpendWise | Budget Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">S</span><span>SpendWise</span></a>
+      <p class="nav-label">MENU</p>
+      <nav class="navigation">
+        <a class="nav-link active" href="#"><span>▦</span> Dashboard</a>
+        <a class="nav-link" href="#categories"><span>◫</span> Categories</a>
+        <a class="nav-link" href="#activity"><span>↕</span> Activity</a>
+        <a class="nav-link" href="#goal"><span>◎</span> Savings goal</a>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-icon">✦</span>
+        <h3>Small steps add up.</h3>
+        <p>Keep checking your spending and stay close to your goals.</p>
+      </div>
+      <p class="sidebar-footer">SPEND SMARTER · LIVE BETTER</p>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">YOUR MONEY, MADE CLEAR</p>
+          <h1>Good day, welcome back!</h1>
+        </div>
+        <div class="profile">
+          <div class="avatar">SW</div>
+          <div><strong>SpendWise User</strong><small>Personal account</small></div>
+        </div>
+      </header>
+
+      <section class="intro-row">
+        <div><h2>Your financial overview</h2><p>Here is a snapshot of your budget.</p></div>
+        <button class="primary-button" id="startBudget">＋ Enter budget details</button>
+      </section>
+
+      <section class="summary-grid" aria-label="Budget summary">
+        <article class="summary-card balance-card">
+          <div class="card-top"><span>Remaining balance</span><span class="card-icon">◈</span></div>
+          <h2 id="remainingBalance">KSh 0.00</h2>
+          <p id="balanceMessage">Enter your budget to calculate your balance.</p>
+        </article>
+        <article class="summary-card">
+          <div class="card-top"><span>Total budget</span><span class="card-icon">▤</span></div>
+          <h2 id="totalBudget">KSh 0.00</h2>
+          <p>Your planned spending limit</p>
+        </article>
+        <article class="summary-card">
+          <div class="card-top"><span>Total expenses</span><span class="card-icon">↗</span></div>
+          <h2 id="totalExpenses">KSh 0.00</h2>
+          <p>Your recorded spending</p>
+        </article>
+      </section>
+
+      <section class="section-heading" id="categories">
+        <div><h2>Spending categories</h2><p>Example categories from your Week 4 dashboard.</p></div>
+        <span class="static-tag">Dashboard preview</span>
+      </section>
+
+      <section class="category-grid">
+        <article class="category-card"><div class="category-symbol food">🍲</div><div><h3>Food</h3><p>Meals and groceries</p></div><strong>KSh 4,500</strong></article>
+        <article class="category-card"><div class="category-symbol transport">🚌</div><div><h3>Transport</h3><p>Travel and commuting</p></div><strong>KSh 2,000</strong></article>
+        <article class="category-card"><div class="category-symbol rent">🏠</div><div><h3>Rent</h3><p>Housing expenses</p></div><strong>KSh 8,000</strong></article>
+        <article class="category-card"><div class="category-symbol fun">🎬</div><div><h3>Entertainment</h3><p>Fun and activities</p></div><strong>KSh 1,500</strong></article>
+        <article class="category-card"><div class="category-symbol savings">🌱</div><div><h3>Savings</h3><p>Money set aside</p></div><strong>KSh 3,000</strong></article>
+        <article class="category-card"><div class="category-symbol bills">💡</div><div><h3>Utilities</h3><p>Water and electricity</p></div><strong>KSh 1,000</strong></article>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="panel" id="activity">
+          <div class="panel-heading"><div><h2>Recent activity</h2><p>Sample entries for the dashboard layout</p></div></div>
+          <div class="activity-row"><span class="activity-dot food"></span><div><strong>Groceries</strong><small>Food · Today</small></div><b>− KSh 1,800</b></div>
+          <div class="activity-row"><span class="activity-dot transport"></span><div><strong>Bus fare</strong><small>Transport · Yesterday</small></div><b>− KSh 300</b></div>
+          <div class="activity-row"><span class="activity-dot bills"></span><div><strong>Electricity</strong><small>Utilities · This week</small></div><b>− KSh 900</b></div>
+        </article>
+        <article class="panel goal-panel" id="goal">
+          <div class="panel-heading"><div><h2>Savings goal</h2><p>Keep building a healthy money habit.</p></div><span class="goal-icon">◎</span></div>
+          <h3>Emergency fund</h3><div class="goal-amount">KSh 12,000 <span>of KSh 30,000</span></div>
+          <div class="progress-track"><div class="progress-fill"></div></div>
+          <p class="goal-caption">40% of your goal reached</p>
+        </article>
+      </section>
+      <footer>SpendWise · A simple way to understand your money.</footer>
+    </main>
+  </div>
+</body>
+</html>
